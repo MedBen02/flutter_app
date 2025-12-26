@@ -1,0 +1,15 @@
+base: en
+fallback: en
+input_directory: lib/i18n
+output_directory: lib/i18n
+output_format: single_file
+input_file_pattern: .i18n.json
+translator: none
+locale_handling: none
+namespaces: false
+flutter:
+  generate_class_names: false
+  generate_loader: false
+  generate_translation_keys_extension: false
+  generate_parameterized_translations: false
+
